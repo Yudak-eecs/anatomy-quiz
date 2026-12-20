@@ -1,0 +1,504 @@
+{
+  "partAStandard": [
+    {
+      "roman": "I",
+      "key": "CN_I",
+      "en": "Olfactory nerve",
+      "zh": "嗅神經"
+    },
+    {
+      "roman": "II",
+      "key": "CN_II",
+      "en": "Optic nerve",
+      "zh": "視神經"
+    },
+    {
+      "roman": "III",
+      "key": "CN_III",
+      "en": "Oculomotor nerve",
+      "zh": "動眼神經"
+    },
+    {
+      "roman": "IV",
+      "key": "CN_IV",
+      "en": "Trochlear nerve",
+      "zh": "滑車神經"
+    },
+    {
+      "roman": "V",
+      "key": "CN_V",
+      "en": "Trigeminal nerve",
+      "zh": "三叉神經"
+    },
+    {
+      "roman": "VI",
+      "key": "CN_VI",
+      "en": "Abducent nerve",
+      "zh": "外旋神經"
+    },
+    {
+      "roman": "VII",
+      "key": "CN_VII",
+      "en": "Facial nerve",
+      "zh": "顏面神經"
+    },
+    {
+      "roman": "VIII",
+      "key": "CN_VIII",
+      "en": "Vestibulocochlear nerve",
+      "zh": "前庭耳蝸神經"
+    },
+    {
+      "roman": "IX",
+      "key": "CN_IX",
+      "en": "Glossopharyngeal nerve",
+      "zh": "舌咽神經"
+    },
+    {
+      "roman": "X",
+      "key": "CN_X",
+      "en": "Vagus nerve",
+      "zh": "迷走神經"
+    },
+    {
+      "roman": "XI",
+      "key": "CN_XI",
+      "en": "Accessory nerve",
+      "zh": "副神經"
+    },
+    {
+      "roman": "XII",
+      "key": "CN_XII",
+      "en": "Hypoglossal nerve",
+      "zh": "舌下神經"
+    }
+  ],
+  "partAScrambled": [
+    {
+      "roman": "I",
+      "key": "CN_XI",
+      "en": "Accessory nerve",
+      "zh": "副神經"
+    },
+    {
+      "roman": "II",
+      "key": "CN_II",
+      "en": "Optic nerve",
+      "zh": "視神經"
+    },
+    {
+      "roman": "III",
+      "key": "CN_III",
+      "en": "Oculomotor nerve",
+      "zh": "動眼神經"
+    },
+    {
+      "roman": "IV",
+      "key": "CN_IV",
+      "en": "Trochlear nerve",
+      "zh": "滑車神經"
+    },
+    {
+      "roman": "V",
+      "key": "CN_V",
+      "en": "Trigeminal nerve",
+      "zh": "三叉神經"
+    },
+    {
+      "roman": "VI",
+      "key": "CN_VI",
+      "en": "Abducent nerve",
+      "zh": "外旋神經"
+    },
+    {
+      "roman": "VII",
+      "key": "CN_VII",
+      "en": "Facial nerve",
+      "zh": "顏面神經"
+    },
+    {
+      "roman": "VIII",
+      "key": "CN_IX",
+      "en": "Glossopharyngeal nerve",
+      "zh": "舌咽神經"
+    },
+    {
+      "roman": "IX",
+      "key": "CN_XII",
+      "en": "Hypoglossal nerve",
+      "zh": "舌下神經"
+    },
+    {
+      "roman": "X",
+      "key": "CN_I",
+      "en": "Olfactory nerve",
+      "zh": "嗅神經"
+    },
+    {
+      "roman": "XI",
+      "key": "CN_VIII",
+      "en": "Vestibulocochlear nerve",
+      "zh": "前庭耳蝸神經"
+    },
+    {
+      "roman": "XII",
+      "key": "CN_X",
+      "en": "Vagus nerve",
+      "zh": "迷走神經"
+    }
+  ],
+  "partBComponents": [
+    {
+      "code": "1",
+      "key": "GSE",
+      "en": "General somatic efferent",
+      "zh": "一般體運動（眼外肌／舌肌）"
+    },
+    {
+      "code": "2",
+      "key": "SVE",
+      "en": "Special visceral efferent",
+      "zh": "特殊內臟運動（咽弓肌：咀嚼／表情／咽喉）"
+    },
+    {
+      "code": "3",
+      "key": "GVE",
+      "en": "General visceral efferent",
+      "zh": "一般內臟運動（副交感腺體／平滑肌）"
+    },
+    {
+      "code": "4",
+      "key": "SSA",
+      "en": "Special somatic afferent",
+      "zh": "特殊體感覺（視覺／聽覺平衡）"
+    },
+    {
+      "code": "5",
+      "key": "SVA",
+      "en": "Special visceral afferent",
+      "zh": "特殊內臟感覺（嗅覺／味覺）"
+    },
+    {
+      "code": "6",
+      "key": "GSA",
+      "en": "General somatic afferent",
+      "zh": "一般體感覺（皮膚／牙齒／痛溫觸）"
+    },
+    {
+      "code": "7",
+      "key": "GVA",
+      "en": "General visceral afferent",
+      "zh": "一般內臟感覺"
+    }
+  ],
+  "partCForamina": [
+    {
+      "code": "A",
+      "key": "optic_canal",
+      "en": "Optic canal",
+      "zh": "視神經管"
+    },
+    {
+      "code": "B",
+      "key": "sof",
+      "en": "Superior orbital fissure",
+      "zh": "眶上裂"
+    },
+    {
+      "code": "C",
+      "key": "cribriform",
+      "en": "Cribriform plate",
+      "zh": "篩板"
+    },
+    {
+      "code": "D",
+      "key": "ovale",
+      "en": "Foramen ovale",
+      "zh": "卵圓孔"
+    },
+    {
+      "code": "E",
+      "key": "stylomastoid",
+      "en": "Stylomastoid foramen",
+      "zh": "莖乳孔"
+    },
+    {
+      "code": "F",
+      "key": "petrotympanic",
+      "en": "Petrotympanic fissure",
+      "zh": "岩鼓裂"
+    },
+    {
+      "code": "G",
+      "key": "jugular",
+      "en": "Jugular foramen",
+      "zh": "頸靜脈孔"
+    },
+    {
+      "code": "H",
+      "key": "greater_petrosal",
+      "en": "Canal of greater petrosal nerve",
+      "zh": "岩大神經管"
+    },
+    {
+      "code": "I",
+      "key": "rotundum",
+      "en": "Foramen rotundum",
+      "zh": "圓孔"
+    },
+    {
+      "code": "J",
+      "key": "inf_tympanic",
+      "en": "Inferior tympanic canaliculus",
+      "zh": "下鼓室小管"
+    },
+    {
+      "code": "K",
+      "key": "iam",
+      "en": "Internal acoustic meatus",
+      "zh": "內耳道"
+    },
+    {
+      "code": "L",
+      "key": "spinosum",
+      "en": "Foramen spinosum",
+      "zh": "棘孔"
+    }
+  ],
+  "items": [
+    {
+      "id": "cn-01",
+      "symptomEn": "Disable of eyeball abduction",
+      "symptomZh": "眼球無法外展",
+      "years": "112, 110-2",
+      "repeatCount": 2,
+      "cnKey": "CN_VI",
+      "componentKey": "GSE",
+      "foramenKey": "sof",
+      "note": "外直肌由 CN VI 支配，經眶上裂入眼眶。",
+      "isErratum": false,
+      "isBonus": false
+    },
+    {
+      "id": "cn-02",
+      "symptomEn": "Paralysis of facial expression",
+      "symptomZh": "顏面表情肌麻痺",
+      "years": "112, 111-2, 111-1, 110-2",
+      "repeatCount": 4,
+      "cnKey": "CN_VII",
+      "componentKey": "SVE",
+      "foramenKey": "stylomastoid",
+      "note": "表情肌源自第二咽弓，故為 SVE（非 GSE）！",
+      "isErratum": false,
+      "isBonus": false
+    },
+    {
+      "id": "cn-03",
+      "symptomEn": "Loss lacrimation",
+      "symptomZh": "無法流淚／乾眼",
+      "years": "112, 111-2, 111-1, 110-2",
+      "repeatCount": 4,
+      "cnKey": "CN_VII",
+      "componentKey": "GVE",
+      "foramenKey": "greater_petrosal",
+      "note": "經岩大神經 → 翼腭神經節 → 淚腺分泌。",
+      "isErratum": false,
+      "isBonus": false
+    },
+    {
+      "id": "cn-04",
+      "symptomEn": "Disable mouth chewing",
+      "symptomZh": "無法咀嚼",
+      "years": "112, 111-2, 111-1, 110-2",
+      "repeatCount": 4,
+      "cnKey": "CN_V",
+      "componentKey": "SVE",
+      "foramenKey": "ovale",
+      "note": "咀嚼肌源自第一咽弓，屬 SVE（非 GSE）！",
+      "isErratum": false,
+      "isBonus": false
+    },
+    {
+      "id": "cn-05",
+      "symptomEn": "Hypersensation / Hyperalgesia in mandible",
+      "symptomZh": "下顎感覺過敏／痛覺過敏",
+      "years": "112, 111-2, 111-1, 110-2",
+      "repeatCount": 4,
+      "cnKey": "CN_V",
+      "componentKey": "GSA",
+      "foramenKey": "ovale",
+      "note": "下顎區一般皮膚黏膜痛溫觸覺由 V3 經卵圓孔入顱。",
+      "isErratum": false,
+      "isBonus": false
+    },
+    {
+      "id": "cn-06",
+      "symptomEn": "Loss sweet taste",
+      "symptomZh": "喪失甜味／舌前 2/3 味覺",
+      "years": "112, 110-2",
+      "repeatCount": 2,
+      "cnKey": "CN_VII",
+      "componentKey": "SVA",
+      "foramenKey": "petrotympanic",
+      "note": "甜味在舌前 2/3，由鼓索神經經岩鼓裂併入舌神經。",
+      "isErratum": false,
+      "isBonus": false
+    },
+    {
+      "id": "cn-07",
+      "symptomEn": "Loss light accommodation",
+      "symptomZh": "喪失對光調節／無法縮瞳",
+      "years": "112, 110-2",
+      "repeatCount": 2,
+      "cnKey": "CN_III",
+      "componentKey": "GVE",
+      "foramenKey": "sof",
+      "note": "CN III 副交感經睫狀神經節支配縮瞳肌與睫狀肌。",
+      "isErratum": false,
+      "isBonus": false
+    },
+    {
+      "id": "cn-08",
+      "symptomEn": "Loss of head balance",
+      "symptomZh": "喪失頭部平衡感",
+      "years": "112, 110-2",
+      "repeatCount": 2,
+      "cnKey": "CN_VIII",
+      "componentKey": "SSA",
+      "foramenKey": "iam",
+      "note": "聽覺與平衡覺皆屬 SSA，經內耳道入顱。",
+      "isErratum": false,
+      "isBonus": false
+    },
+    {
+      "id": "cn-09",
+      "symptomEn": "Analgesia of ear auricle",
+      "symptomZh": "外耳廓感覺喪失",
+      "years": "112",
+      "repeatCount": 1,
+      "cnKey": "CN_VII",
+      "componentKey": "GSA",
+      "foramenKey": "stylomastoid",
+      "note": "112-1 官方紅筆配對給 CN VII / GSA / 莖乳孔。",
+      "isErratum": false,
+      "isBonus": false
+    },
+    {
+      "id": "cn-10",
+      "symptomEn": "Disability of mouth retraction",
+      "symptomZh": "無法收回／後縮下巴",
+      "years": "112",
+      "repeatCount": 1,
+      "cnKey": "CN_V",
+      "componentKey": "SVE",
+      "foramenKey": "ovale",
+      "note": "顳肌後纖維負責 retrusion，屬第一咽弓 SVE。",
+      "isErratum": false,
+      "isBonus": false
+    },
+    {
+      "id": "cn-11",
+      "symptomEn": "Dry mouth",
+      "symptomZh": "口乾／唾液分泌減少",
+      "years": "110-2",
+      "repeatCount": 1,
+      "cnKey": "CN_VII",
+      "componentKey": "GVE",
+      "foramenKey": "petrotympanic",
+      "note": "110-2 紅藍筆皆寫 CN VII／GVE／岩鼓裂（顎下／舌下腺）。理論上腮腺亦可對應 CN IX／GVE／下鼓室小管。",
+      "isErratum": false,
+      "isBonus": false
+    },
+    {
+      "id": "cn-12",
+      "symptomEn": "Loss forehead sweating",
+      "symptomZh": "前額無法流汗",
+      "years": "111-2, 111-1",
+      "repeatCount": 2,
+      "cnKey": "CN_VII",
+      "componentKey": "GVE",
+      "foramenKey": "jugular",
+      "note": "【勘誤提醒】生理上汗腺由交感神經支配；惟 111-2 與 111-1 兩份原卷紅筆均寫 Jugular foramen / GVE / CN VII。",
+      "isErratum": true,
+      "isBonus": false
+    },
+    {
+      "id": "cn-13",
+      "symptomEn": "Disability of voice production",
+      "symptomZh": "無法發聲／聲音沙啞",
+      "years": "111-2, 111-1",
+      "repeatCount": 2,
+      "cnKey": "CN_X",
+      "componentKey": "SVE",
+      "foramenKey": "jugular",
+      "note": "喉內在肌由 CN X（喉返／外喉）支配，經頸靜脈孔。",
+      "isErratum": false,
+      "isBonus": false
+    },
+    {
+      "id": "cn-14",
+      "symptomEn": "Loss olfaction",
+      "symptomZh": "喪失嗅覺",
+      "years": "111-2, 111-1",
+      "repeatCount": 2,
+      "cnKey": "CN_I",
+      "componentKey": "SVA",
+      "foramenKey": "cribriform",
+      "note": "嗅覺與味覺在解剖學同歸 SVA（非 SSA！）。",
+      "isErratum": false,
+      "isBonus": false
+    },
+    {
+      "id": "cn-15",
+      "symptomEn": "Disability of eyeball adduction",
+      "symptomZh": "眼球無法內收",
+      "years": "111-2, 111-1",
+      "repeatCount": 2,
+      "cnKey": "CN_III",
+      "componentKey": "GSE",
+      "foramenKey": "sof",
+      "note": "內直肌由 CN III 支配（純體運動 GSE）。",
+      "isErratum": false,
+      "isBonus": false
+    },
+    {
+      "id": "cn-b1",
+      "symptomEn": "Disability of eye elevation and intorsion",
+      "symptomZh": "眼球無法上視並內旋（上直肌）",
+      "years": "109 醫學補充",
+      "repeatCount": 1,
+      "cnKey": "CN_III",
+      "componentKey": "GSE",
+      "foramenKey": "sof",
+      "note": "上直肌 Superior rectus 由 CN III 支配，負責上視＋內旋。",
+      "isErratum": false,
+      "isBonus": true
+    },
+    {
+      "id": "cn-b2",
+      "symptomEn": "Disability of eye depression and intorsion",
+      "symptomZh": "眼球無法下視並內旋（上斜肌）",
+      "years": "109 醫學補充",
+      "repeatCount": 1,
+      "cnKey": "CN_IV",
+      "componentKey": "GSE",
+      "foramenKey": "sof",
+      "note": "上斜肌 Superior oblique 由 CN IV 支配，負責下視＋內旋。",
+      "isErratum": false,
+      "isBonus": true
+    },
+    {
+      "id": "cn-b3",
+      "symptomEn": "Disability of eye depression and extorsion",
+      "symptomZh": "眼球無法下視並外旋（下直肌）",
+      "years": "109 醫學補充",
+      "repeatCount": 1,
+      "cnKey": "CN_III",
+      "componentKey": "GSE",
+      "foramenKey": "sof",
+      "note": "下直肌 Inferior rectus 由 CN III 支配，負責下視＋外旋。",
+      "isErratum": false,
+      "isBonus": true
+    }
+  ]
+}
